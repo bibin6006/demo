@@ -9,6 +9,8 @@ public class Demo100Application {
 	public static void main(String[] args) {
 		SpringApplication.run(Demo100Application.class, args);
 		System.out.println("hello world");
+
+        System.out.println("hellooooooooo");
 	}
 
 }
